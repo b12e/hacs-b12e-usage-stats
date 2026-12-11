@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T22:15:57.976806+00:00",
+  "generated_at": "2026-12-11T23:08:14.097643+00:00",
   "domain": "lynkco",
   "source_repo": "b12e/ha_lynkco_2025",
   "analytics_source": "https://analytics.home-assistant.io/custom_integrations.json",
   "usage_per_version": {
-    "2026.12.1": 55,
+    "2026.12.1": 57,
     "0.6.1": 5,
-    "2026.11.1": 5,
+    "2026.11.1": 4,
     "2026.11.0": 1
   },
-  "total_usage": 66
+  "total_usage": 67
 }
