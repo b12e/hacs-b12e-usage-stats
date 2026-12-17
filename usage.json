@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-17T12:43:16.954936+00:00",
+  "generated_at": "2026-12-17T19:53:46.948545+00:00",
   "analytics_source": "https://analytics.home-assistant.io/custom_integrations.json",
   "integrations": {
     "lynkco": {
       "source_repo": "b12e/ha_lynkco_2025",
       "usage_per_version": {
-        "2026.12.1": 60,
+        "2026.12.1": 61,
         "0.6.1": 5,
         "2026.11.1": 4,
         "2026.11.0": 1
       },
-      "total_usage": 70
+      "total_usage": 71
     },
     "flinx_garage": {
       "source_repo": "b12e/flinx-garage-ha",
@@ -26,5 +26,5 @@
       "total_usage": 49
     }
   },
-  "total_usage": 119
+  "total_usage": 120
 }
