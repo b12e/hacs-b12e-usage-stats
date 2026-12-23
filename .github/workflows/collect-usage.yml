@@ -66,4 +66,14 @@ jobs:
             exit 0
           fi
           git commit -m "chore: update usage stats [skip ci]"
-          git push
+          # GitHub occasionally rejects a push with a transient server error.
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            echo "::warning::Push failed (attempt $attempt of 3)"
+            if [ "$attempt" -lt 3 ]; then
+              sleep $((attempt * 10))
+            fi
+          done
+          exit 1
